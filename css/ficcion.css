@@ -1,0 +1,115 @@
+/* =========================================================
+   Páginas de ficción: estructura común + un tema por mundo
+   (se carga después de estilos.css)
+   ========================================================= */
+.ficcion { --f-fondo: #17111d; --f-fondo-2: #211827; --f-texto: #f3ebe4; --f-suave: #bfb2c4; --f-acento: var(--lila); --f-sobre-acento: #1d1027; --f-titulo: var(--serif); background: var(--f-fondo); color: var(--f-texto); }
+.ficcion .nav { background: color-mix(in srgb, var(--f-fondo) 82%, transparent); }
+.ficcion .nav__marca em, .ficcion .eyebrow { color: var(--f-acento); }
+.ficcion .nav__links .nav__cta { background: var(--f-acento); color: var(--f-sobre-acento); }
+.ficcion .play { background: var(--f-acento); color: var(--f-sobre-acento); }
+.ficcion .reproductor__btn, .ficcion .reproductor__barra i { background: var(--f-acento); }
+
+.volver { display: inline-block; margin: 1.6rem clamp(1.2rem, 4vw, 3rem) 0; color: var(--f-suave); text-decoration: none; font-size: .9rem; }
+.volver:hover { color: var(--f-texto); }
+
+.f-hero { max-width: var(--ancho); margin: 0 auto; padding: clamp(2rem, 6vw, 4.5rem) clamp(1.2rem, 4vw, 3rem); display: grid; grid-template-columns: minmax(240px, .9fr) 1.3fr; gap: clamp(2rem, 5vw, 4.5rem); align-items: center; }
+.f-hero__portada img, .f-hero__portada .camafeo-grande { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 20px; box-shadow: 0 40px 90px -40px rgba(0,0,0,.9); }
+.f-hero h1 { font-family: var(--f-titulo); font-size: clamp(2.4rem, 5.5vw, 4.4rem); color: var(--f-titulo-color, var(--f-texto)); }
+.f-hero__lema { font-family: var(--serif); font-style: italic; font-size: clamp(1.2rem, 2.2vw, 1.6rem); color: var(--f-acento); }
+.f-hero__desc { color: var(--f-suave); max-width: 36em; }
+.f-hero__datos { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1.2rem 0 1.6rem; padding: 0; list-style: none; }
+.f-hero__datos li { border: 1px solid color-mix(in srgb, var(--f-texto) 18%, transparent); border-radius: 999px; padding: .3em 1em; font-size: .85rem; color: var(--f-suave); }
+.f-hero__botones { display: flex; flex-wrap: wrap; gap: .8rem; }
+.btn--f { background: var(--f-acento); color: var(--f-sobre-acento); }
+.f-compartir { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; margin-top: .9rem; }
+.f-compartir__btn { font: 600 .88rem var(--sans); color: var(--f-texto); background: transparent; border: 1px solid color-mix(in srgb, var(--f-texto) 22%, transparent); border-radius: 999px; padding: .5em 1.1em; cursor: pointer; transition: border-color .2s, background .2s; }
+.f-compartir__btn:hover { border-color: var(--f-acento); background: color-mix(in srgb, var(--f-acento) 12%, transparent); }
+.f-compartir__menu { flex-basis: 100%; display: flex; flex-wrap: wrap; gap: .5rem; }
+.f-compartir__menu[hidden] { display: none; }
+.f-compartir__menu a { font: 600 .85rem var(--sans); color: var(--f-sobre-acento); background: var(--f-acento); text-decoration: none; border-radius: 999px; padding: .45em 1em; }
+.btn--f-borde { border-color: color-mix(in srgb, var(--f-texto) 25%, transparent); color: var(--f-texto); }
+
+.f-episodios { max-width: 900px; margin: 0 auto; padding: 2rem clamp(1.2rem, 4vw, 3rem) 6rem; }
+.f-seguir { display: flex; align-items: center; gap: 1.2rem; margin-top: 2.5rem; padding: 1.4rem 1.6rem; border-radius: 18px; background: var(--f-fondo-2); border: 1px solid color-mix(in srgb, var(--f-acento) 45%, transparent); }
+.f-seguir__icono { font-size: 2rem; }
+.f-seguir h3 { margin: 0 0 .3rem; font-size: 1.15rem; color: var(--f-titulo-color, var(--f-texto)); }
+.f-seguir p { margin: 0; color: var(--f-suave); font-size: .92rem; }
+.f-seguir .btn { flex-shrink: 0; }
+@media (max-width: 640px) { .f-seguir { flex-direction: column; align-items: flex-start; } }
+.f-episodios > h2 { font-family: var(--f-titulo); }
+.f-episodios__aviso { margin: -.4rem 0 1.4rem; color: var(--f-acento, #f2c46d); font-weight: 600; letter-spacing: .02em; }
+.grupo { font-family: var(--f-titulo); font-size: 1.5rem; margin: 2.6rem 0 1rem; padding-bottom: .5rem; border-bottom: 1px solid color-mix(in srgb, var(--f-texto) 15%, transparent); color: var(--f-acento); }
+.lista-eps { list-style: none; margin: 0; padding: 0; display: grid; gap: .7rem; }
+.ep { display: flex; align-items: center; gap: 1rem; padding: .75rem 1rem .75rem .75rem; border-radius: 16px; background: var(--f-fondo-2); border: 1px solid color-mix(in srgb, var(--f-texto) 8%, transparent); transition: border-color .2s, transform .2s; }
+.ep:hover { border-color: color-mix(in srgb, var(--f-acento) 60%, transparent); transform: translateX(3px); }
+.ep img { width: 64px; height: 64px; border-radius: 10px; object-fit: cover; flex: none; }
+.ep__texto { min-width: 0; }
+.ep h4 { font-size: 1.02rem; }
+.ep__num { margin: 0; font-size: .72rem; text-transform: uppercase; letter-spacing: .12em; font-weight: 700; color: var(--f-acento); }
+.ep__meta { margin: .1rem 0 0; font-size: .82rem; color: var(--f-suave); }
+.ep--avance { opacity: .8; }
+.ep--avance .play { width: 42px; height: 42px; }
+.ep--especial { background: linear-gradient(100deg, color-mix(in srgb, var(--f-acento) 22%, var(--f-fondo-2)), var(--f-fondo-2) 60%); }
+.vacio { color: var(--f-suave); }
+.f-episodios .videos p { color: var(--f-suave); }
+.f-nota { margin-top: 2rem; padding: 1.2rem 1.4rem; border-radius: 16px; border: 1px dashed color-mix(in srgb, var(--f-texto) 25%, transparent); color: var(--f-suave); }
+.f-nota a { color: var(--f-acento); }
+
+/* ---------- Tema: Piérdete en el laberinto ---------- */
+.tema-laberinto { --f-fondo: #0b1d1e; --f-fondo-2: #112a2a; --f-texto: #efe2bf; --f-suave: #a9b9a8; --f-acento: #e7c36c; --f-sobre-acento: #10201f; --f-titulo: 'Cinzel', serif; --f-titulo-color: #e7c36c;
+  background-image: radial-gradient(circle at 15% 10%, rgba(231,195,108,.10), transparent 40%), repeating-linear-gradient(0deg, transparent 0 46px, rgba(231,195,108,.035) 46px 48px), repeating-linear-gradient(90deg, transparent 0 46px, rgba(231,195,108,.035) 46px 48px); }
+.tema-laberinto .f-hero h1 { letter-spacing: .02em; }
+.tema-laberinto .f-hero__portada img { border: 1px solid rgba(231,195,108,.5); outline: 8px solid rgba(231,195,108,.08); }
+
+/* ---------- Tema: Porque no nos lo dijimos ---------- */
+.tema-pnnld { --f-fondo: #3d0b0e; --f-fondo-2: #561317; --f-texto: #fbe9d6; --f-suave: #f2bfa6; --f-acento: #ffc24b; --f-sobre-acento: #4a0c10; --f-titulo-color: #fbe9d6;
+  background-image: linear-gradient(180deg, #7d1518 0, #3d0b0e 520px); }
+.tema-pnnld .f-hero h1 { font-weight: 600; }
+.tema-pnnld .f-hero h1 em { color: #ffc24b; font-style: normal; }
+.tema-pnnld .ep { border-left: 4px solid #ff8a3d; }
+
+/* ---------- Tema: La Voz de la Fantasía ---------- */
+.tema-fantasia { --f-fondo: #efe7f8; --f-fondo-2: #ffffff; --f-texto: #2c2140; --f-suave: #6a5a86; --f-acento: #7a4fc2; --f-sobre-acento: #fff; --f-titulo-color: #4b2c86;
+  background-image: radial-gradient(circle at 90% 5%, rgba(255,184,107,.35), transparent 30%), radial-gradient(circle at 5% 40%, rgba(107,196,255,.25), transparent 30%); }
+.tema-fantasia .nav { border-bottom-color: rgba(44,33,64,.1); }
+.tema-fantasia .nav__links a { color: #6a5a86; }
+.tema-fantasia .nav__toggle { color: #2c2140; }
+.tema-fantasia .f-hero h1 { font-style: italic; font-weight: 600; }
+.tema-fantasia .f-hero__portada img { aspect-ratio: 16/10; border: 6px solid #fff; }
+.tema-fantasia .arcoiris { height: 6px; background: linear-gradient(90deg, #ff7b7b, #ffb86b, #ffe66b, #7be08f, #6bc4ff, #a98bff); }
+.tema-fantasia .ep { box-shadow: 0 6px 20px -12px rgba(75,44,134,.35); }
+.tema-fantasia .reproductor { background: rgba(255,255,255,.95); color: #2c2140; }
+.tema-fantasia .pie { color: #6a5a86; border-top-color: rgba(44,33,64,.1); }
+
+/* ---------- Tema: Lilas para un Duque ---------- */
+.tema-lilas { --f-fondo: #120c24; --f-fondo-2: #1d1538; --f-texto: #efe6fb; --f-suave: #b9a8d6; --f-acento: #b98af2; --f-sobre-acento: #160d2b; --f-titulo-color: #ffffff;
+  background-image: radial-gradient(circle at 12% 8%, rgba(255,236,190,.16), transparent 22%), radial-gradient(circle at 85% 30%, rgba(164,107,232,.22), transparent 40%), radial-gradient(circle at 10% 90%, rgba(164,107,232,.18), transparent 40%); }
+.tema-lilas .f-hero h1 { font-style: italic; }
+.tema-lilas .f-hero__lema { color: #f2c46d; }
+.tema-lilas .eyebrow { color: #f2c46d; }
+.tema-lilas .f-hero__portada img { border: 1px solid rgba(242,196,109,.4); box-shadow: 0 0 0 10px rgba(164,107,232,.08), 0 40px 90px -30px rgba(164,107,232,.6); }
+.tema-lilas .filigrana { text-align: center; color: #f2c46d; letter-spacing: .6em; margin: 0; }
+.pronto { max-width: 720px; margin: 0 auto; padding: 1rem clamp(1.2rem, 4vw, 3rem) 6rem; text-align: center; }
+.pronto h2 { font-style: italic; color: #fff; }
+.pronto p { color: var(--f-suave); }
+.pronto .pronto__fecha { display: inline-block; margin: .2rem 0 .8rem; padding: .5rem 1.2rem; border-radius: 999px; border: 1px solid #f2c46d; color: #f2c46d; font-weight: 700; letter-spacing: .03em; }
+.pronto a { color: var(--f-acento); }
+.pronto__adelanto { display: grid; justify-items: center; gap: 1rem; }
+.pronto__video { width: 230px; }
+.pronto__adelanto p { max-width: 26em; }
+/* Vídeo de Lizzy a la izquierda y tráiler a la derecha */
+.pronto:has(.pronto__dos) { max-width: 960px; }
+.pronto__dos { margin-top: 2.5rem; display: grid; grid-template-columns: 260px 1fr; gap: 2.5rem; align-items: start; }
+.pronto__adelanto p { font-size: .92rem; }
+.pronto__trailer { text-align: left; }
+.pronto__trailer h3 { font-family: var(--f-titulo); font-size: 1.6rem; color: #fff; margin: .2rem 0 1rem; }
+.pronto__trailer .f-seguir { margin-top: 1.5rem; display: grid; grid-template-columns: auto 1fr; align-items: start; column-gap: 1rem; row-gap: 1rem; }
+.pronto__trailer .f-seguir .btn { grid-column: 2; justify-self: start; }
+.pronto .btn--f { color: var(--f-sobre-acento); }
+@media (max-width: 760px) { .pronto__dos { grid-template-columns: 1fr; } }
+
+@media (max-width: 860px) {
+  .f-hero { grid-template-columns: 1fr; }
+  .f-hero__portada { max-width: 380px; }
+  .ep img { display: none; }
+}

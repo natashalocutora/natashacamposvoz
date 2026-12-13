@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>La Voz de la Fantasía · Audiocuentos para soñar</title>
+  <meta name="description" content="Programa de audiocuentos creado y locutado por Natasha Campos, con Héctor Deleyto. Mundos mágicos y personajes inolvidables para soñar.">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  <link rel="canonical" href="https://natashacamposvoz.com/ficciones/la-voz-de-la-fantasia.html">
+  <meta property="og:url" content="https://natashacamposvoz.com/ficciones/la-voz-de-la-fantasia.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="La Voz de la Fantasía · Audiocuentos para soñar">
+  <meta property="og:description" content="Programa de audiocuentos creado y locutado por Natasha Campos, con Héctor Deleyto. Mundos mágicos y personajes inolvidables para soñar.">
+  <meta property="og:image" content="https://natashacamposvoz.com/img/portadas/voz-fantasia-ancha.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400;1,9..144,600&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/estilos.css">
+  <link rel="stylesheet" href="../css/ficcion.css">
+</head>
+<body class="ficcion tema-fantasia">
+
+<header class="nav">
+  <a class="nav__marca" href="../index.html">Natasha <em>Campos</em></a>
+  <button class="nav__toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+  <nav class="nav__links">
+    <a href="../index.html#locucion">Locución</a>
+    <a href="../index.html#doblaje">Doblaje</a>
+    <a href="../index.html#radio">Radio</a>
+    <a href="../index.html#ficciones">Ficciones</a>
+    <a href="../index.html#sobre-mi">Sobre mí</a>
+    <a href="../index.html#contacto" class="nav__cta">Contacto</a>
+  </nav>
+</header>
+<div class="arcoiris"></div>
+
+<main>
+  <a class="volver" href="../index.html#ficciones">← Todas las ficciones</a>
+
+  <section class="f-hero">
+    <div class="f-hero__portada"><img src="../img/portadas/voz-fantasia-ancha.jpg" alt="Portada de La Voz de la Fantasía, con Natasha Campos y Héctor Deleyto"></div>
+    <div>
+      <p class="eyebrow">Audiocuentos para soñar</p>
+      <h1>La Voz de la Fantasía</h1>
+      <p class="f-hero__lema">Mundos mágicos y personajes inolvidables.</p>
+      <p class="f-hero__desc">Un programa de audiocuentos que te transporta a mundos mágicos y te invita a soñar con historias emocionantes. Creado y locutado por Natasha Campos, con la colaboración de Héctor Deleyto en la locución. Ideal para todos los que aman la narrativa oral y la imaginación.</p>
+      <ul class="f-hero__datos"><li>Para toda la familia</li><li>Con Héctor Deleyto</li></ul>
+      <div class="f-hero__botones">
+        <a href="#episodios" class="btn btn--f" data-empezar>▶ Empieza por el principio</a>
+        <a href="#" class="btn btn--f-borde" data-spotify target="_blank" rel="noopener">Escúchalo en Spotify</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="f-episodios">
+    <h2>Cuentos</h2>
+    <div id="episodios" data-serie="voz-fantasia"></div>
+    <p class="f-nota">✨ La cuarta temporada, <strong>El laberinto de las horas perdidas</strong>, creció tanto que ahora tiene su propio podcast: <a href="laberinto.html">Piérdete en el laberinto</a>.</p>
+  </section>
+</main>
+
+<footer class="pie"><p>© <span id="anio"></span> Natasha Campos · Ficciones sonoras · <a href="../legal.html">Aviso legal y privacidad</a></p></footer>
+
+<div class="reproductor" hidden>
+  <button class="reproductor__btn" aria-label="Pausa">❚❚</button>
+  <div class="reproductor__info"><span class="reproductor__titulo"></span><div class="reproductor__barra"><i></i></div></div>
+  <button class="reproductor__cerrar" aria-label="Cerrar">✕</button>
+</div>
+
+<script src="../data/podcasts.js"></script>
+<script src="../js/ficcion.js"></script>
+<script src="../js/main.js"></script>
+<script data-goatcounter="https://natashacamposvoz.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
