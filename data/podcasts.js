@@ -787,6 +787,16 @@ window.PODCASTS = {
                   "link":  "https://podcasters.spotify.com/pod/show/natasha-campos",
                   "episodes":  [
                                    {
+                                       "title":  "1x03 El primer impacto",
+                                       "date":  "2026-12-16",
+                                       "duration":  "00:40:00",
+                                       "audio":  "https://anchor.fm/s/1164529ac/podcast/play/130264685/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-28%2F437841950-44100-2-8305dae5026c5.m4a",
+                                       "image":  "img/eps/5b948e13b147ea9e.jpg",
+                                       "season":  null,
+                                       "episode":  null,
+                                       "type":  "full"
+                                   },
+                                   {
                                        "title":  "1x02. Entre dos mundos",
                                        "date":  "2026-12-09",
                                        "duration":  "00:33:25",
