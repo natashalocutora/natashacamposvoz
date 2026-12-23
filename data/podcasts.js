@@ -787,13 +787,23 @@ window.PODCASTS = {
                   "link":  "https://podcasters.spotify.com/pod/show/natasha-campos",
                   "episodes":  [
                                    {
+                                       "title":  "1x04 Un paseo entre dos miradas",
+                                       "date":  "2026-12-23",
+                                       "duration":  "00:43:11",
+                                       "audio":  "https://anchor.fm/s/1164529ac/podcast/play/130265013/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-28%2F437843162-44100-2-1be64998a9d41.m4a",
+                                       "image":  "img/eps/858af6ac43952936.jpg",
+                                       "season":  "1",
+                                       "episode":  "4",
+                                       "type":  "full"
+                                   },
+                                   {
                                        "title":  "1x03 El primer impacto",
                                        "date":  "2026-12-16",
                                        "duration":  "00:40:00",
-                                       "audio":  "https://anchor.fm/s/1164529ac/podcast/play/130264685/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-28%2F437841950-44100-2-8305dae5026c5.m4a",
+                                       "audio":  "https://anchor.fm/s/1164529ac/podcast/play/130264685/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-16%2F439614251-44100-2-f31b62a7b38d7.m4a",
                                        "image":  "img/eps/5b948e13b147ea9e.jpg",
-                                       "season":  null,
-                                       "episode":  null,
+                                       "season":  "1",
+                                       "episode":  "3",
                                        "type":  "full"
                                    },
                                    {
