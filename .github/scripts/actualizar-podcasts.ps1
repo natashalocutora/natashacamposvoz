@@ -58,7 +58,7 @@ foreach ($key in $feeds.Keys) {
     $ii = Get-Child $it 'image'
     $eps += [ordered]@{
       title    = ($it.title.InnerText -replace '\s+', ' ').Trim()
-      date     = ([datetime]$it.pubDate).ToString('yyyy-MM-dd')
+      date     = [TimeZoneInfo]::ConvertTimeBySystemTimeZoneId(([datetime]$it.pubDate).ToUniversalTime(), 'Romance Standard Time').ToString('yyyy-MM-dd')   # dia en Madrid
       duration = (Get-Child $it 'duration').InnerText
       audio    = $it.enclosure.url
       image    = if ($ii) { Get-Miniatura $ii.href } else { '' }

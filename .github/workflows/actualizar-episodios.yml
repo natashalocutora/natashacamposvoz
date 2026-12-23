@@ -22,7 +22,6 @@ jobs:
       - name: Leer las RSS
         shell: powershell
         run: |
-          tzutil /s "Romance Standard Time"
           & .\.github\scripts\actualizar-podcasts.ps1
 
       # Lanzado a mano publica siempre (commit vacio si hace falta), para poder probarlo
