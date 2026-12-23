@@ -1,0 +1,46 @@
+name: Actualizar episodios
+
+# Cada miercoles, 8:17, 9:17 y 11:17 en Madrid (horario de invierno; una hora mas en verano)
+on:
+  schedule:
+    - cron: '17 7,8,10 * * 3'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency: actualizar-episodios
+
+jobs:
+  actualizar:
+    runs-on: windows-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Leer las RSS
+        shell: powershell
+        run: |
+          tzutil /s "Romance Standard Time"
+          & .\.github\scripts\actualizar-podcasts.ps1
+
+      # Lanzado a mano publica siempre (commit vacio si hace falta), para poder probarlo
+      - name: Publicar si hay novedades
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -e
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/podcasts.js img/eps
+          if git diff --cached --quiet && [ "$GITHUB_EVENT_NAME" != "workflow_dispatch" ]; then
+            echo "Sin episodios nuevos"
+            exit 0
+          fi
+          git diff --cached --stat
+          git commit --allow-empty -m "Actualizar episodios (automatico)"
+          git push
+          # Los push hechos con este token no publican Pages por si solos
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
