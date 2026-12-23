@@ -287,7 +287,7 @@ window.PODCASTS = {
                                           },
                                           {
                                               "title":  "El Sueño Legendario",
-                                              "date":  "2025-07-13",
+                                              "date":  "2025-07-12",
                                               "duration":  "00:10:03",
                                               "audio":  "https://anchor.fm/s/106506bec/podcast/play/105414328/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-6-12%2F5746cad3-9659-9508-9e75-5b30f8838601.mp3",
                                               "image":  "img/eps/1fb78c448c65ff16.jpg",
@@ -404,7 +404,7 @@ window.PODCASTS = {
                       "episodes":  [
                                        {
                                            "title":  "07. SPOILER Conociendo a los personajes",
-                                           "date":  "2026-01-23",
+                                           "date":  "2026-01-22",
                                            "duration":  "00:37:26",
                                            "audio":  "https://anchor.fm/s/10e239614/podcast/play/114361476/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-0-21%2F416584932-44100-2-56ac8002681b4.m4a",
                                            "image":  "img/eps/a67458a141edbf5c.jpg",
@@ -414,7 +414,7 @@ window.PODCASTS = {
                                        },
                                        {
                                            "title":  "06. La niña que no cruzó",
-                                           "date":  "2026-01-23",
+                                           "date":  "2026-01-22",
                                            "duration":  "00:14:48",
                                            "audio":  "https://anchor.fm/s/10e239614/podcast/play/114361220/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-0-21%2F416584248-44100-2-c2fffef012c38.m4a",
                                            "image":  "img/eps/3f5d20c05512213d.jpg",
@@ -424,7 +424,7 @@ window.PODCASTS = {
                                        },
                                        {
                                            "title":  "05. el guardian que no era",
-                                           "date":  "2026-01-23",
+                                           "date":  "2026-01-22",
                                            "duration":  "00:23:29",
                                            "audio":  "https://anchor.fm/s/10e239614/podcast/play/114358382/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-0-21%2F416580569-44100-2-e4b09462d7685.m4a",
                                            "image":  "img/eps/c5efadfe963c1f3d.jpg",
@@ -434,7 +434,7 @@ window.PODCASTS = {
                                        },
                                        {
                                            "title":  "04. La mentira del reflejo",
-                                           "date":  "2026-01-23",
+                                           "date":  "2026-01-22",
                                            "duration":  "00:19:56",
                                            "audio":  "https://anchor.fm/s/10e239614/podcast/play/114354996/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-0-21%2F416576002-44100-2-d0b09cfe34385.m4a",
                                            "image":  "img/eps/ac0481245062d92a.jpg",
@@ -444,7 +444,7 @@ window.PODCASTS = {
                                        },
                                        {
                                            "title":  "03. La fuente donde el tiempo se esconde",
-                                           "date":  "2026-01-23",
+                                           "date":  "2026-01-22",
                                            "duration":  "00:19:47",
                                            "audio":  "https://anchor.fm/s/10e239614/podcast/play/114346893/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-0-21%2F416565216-44100-2-cf36ff7df031f.m4a",
                                            "image":  "img/eps/f7a6e7df418c475f.jpg",
@@ -454,7 +454,7 @@ window.PODCASTS = {
                                        },
                                        {
                                            "title":  "02. El espejo que hablaba en sueños",
-                                           "date":  "2026-01-23",
+                                           "date":  "2026-01-22",
                                            "duration":  "00:12:41",
                                            "audio":  "https://anchor.fm/s/10e239614/podcast/play/114346045/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-0-21%2F416563968-44100-2-a511ab7c7e1d6.m4a",
                                            "image":  "img/eps/fc08ac2c2f781580.jpg",
@@ -464,7 +464,7 @@ window.PODCASTS = {
                                        },
                                        {
                                            "title":  "01. El laberinto de las horas perdidas",
-                                           "date":  "2026-01-23",
+                                           "date":  "2026-01-22",
                                            "duration":  "00:11:56",
                                            "audio":  "https://anchor.fm/s/10e239614/podcast/play/114343047/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-0-21%2F416560060-44100-2-91d308a04c068.m4a",
                                            "image":  "img/eps/bb272f4ec9eeb8b5.jpg",
@@ -501,7 +501,7 @@ window.PODCASTS = {
                                    },
                                    {
                                        "title":  "2x13 La reunión del equipo… y una verdad inesperada",
-                                       "date":  "2026-09-09",
+                                       "date":  "2026-09-08",
                                        "duration":  "01:19:51",
                                        "audio":  "https://anchor.fm/s/10e0529cc/podcast/play/124754628/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-8%2F431483752-44100-2-eb3d45b584356.mp3",
                                        "image":  "img/eps/06d77065d16d00b9.jpg",
@@ -521,7 +521,7 @@ window.PODCASTS = {
                                    },
                                    {
                                        "title":  "2x11 El Intercambio",
-                                       "date":  "2026-08-25",
+                                       "date":  "2026-08-24",
                                        "duration":  "00:37:27",
                                        "audio":  "https://anchor.fm/s/10e0529cc/podcast/play/123920997/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-7-24%2F430423683-44100-2-2631c25d7d6e.m4a",
                                        "image":  "img/eps/48c26bd31a752458.jpg",
@@ -531,7 +531,7 @@ window.PODCASTS = {
                                    },
                                    {
                                        "title":  "2x10 El camino termina aquí",
-                                       "date":  "2026-08-19",
+                                       "date":  "2026-08-18",
                                        "duration":  "00:28:16",
                                        "audio":  "https://anchor.fm/s/10e0529cc/podcast/play/123686896/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-7-12%2F429718401-44100-2-0f4769d6a19bc.m4a",
                                        "image":  "img/eps/60f73992d979b75f.jpg",
@@ -571,7 +571,7 @@ window.PODCASTS = {
                                    },
                                    {
                                        "title":  "2x6 Siempre",
-                                       "date":  "2026-07-20",
+                                       "date":  "2026-07-19",
                                        "duration":  "00:28:54",
                                        "audio":  "https://anchor.fm/s/10e0529cc/podcast/play/128462783/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-30%2F435472960-44100-2-3ce6e7ccfcb64.m4a",
                                        "image":  "img/eps/0387cbe8850750e5.jpg",
