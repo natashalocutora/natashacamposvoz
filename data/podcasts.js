@@ -787,6 +787,16 @@ window.PODCASTS = {
                   "link":  "https://podcasters.spotify.com/pod/show/natasha-campos",
                   "episodes":  [
                                    {
+                                       "title":  "1x05. Lo que no debía verse Parte 1",
+                                       "date":  "2026-12-30",
+                                       "duration":  "00:29:57",
+                                       "audio":  "https://anchor.fm/s/1164529ac/podcast/play/130265965/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-28%2F437843634-44100-2-5d59e7a2f3be8.m4a",
+                                       "image":  "img/eps/9c8cdd89b953bdd0.jpg",
+                                       "season":  "1",
+                                       "episode":  "5",
+                                       "type":  "full"
+                                   },
+                                   {
                                        "title":  "1x04 Un paseo entre dos miradas",
                                        "date":  "2026-12-23",
                                        "duration":  "00:43:11",
