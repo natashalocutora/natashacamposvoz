@@ -185,7 +185,8 @@
   // y deja el enlace copiado para pegarlo en el sticker «Enlace». Solo en móviles que lo admiten.
   document.querySelectorAll('[data-historia]').forEach(caja => {
     const { historia, historiaUrl: url } = caja.dataset;
-    const admite = navigator.canShare && matchMedia('(pointer: coarse)').matches
+    const android = /Android/i.test(navigator.userAgent);
+    const admite = android || navigator.canShare && matchMedia('(pointer: coarse)').matches
       && navigator.canShare({ files: [new File(['x'], 'historia.jpg', { type: 'image/jpeg' })] });
     if (!admite) return;
     const btn = document.createElement('button');
@@ -197,6 +198,31 @@
     aviso.setAttribute('role', 'status');
     aviso.hidden = true;
     caja.append(btn, aviso);
+    // Android: al compartir, Instagram no siempre ofrece «Historia». Se guarda la imagen y se abre la cámara de historias
+    if (android) {
+      const pasos = document.createElement('ol');
+      pasos.className = 'historia__pasos';
+      pasos.hidden = true;
+      const nombre = `historia-${historia.split('/').pop()}`;
+      pasos.innerHTML = `<li><a class="${btn.className}" data-guardar download="${nombre}">⬇️ Guardar la imagen</a></li>
+        <li><a class="${btn.className}" data-abrir>📸 Abrir Instagram</a></li>
+        <li>Elige la imagen en tu galería: es la más reciente.</li>
+        <li>Añade el sticker <strong>«Enlace»</strong> y pega: el enlace ya está copiado.</li>`;
+      const guardar = pasos.querySelector('[data-guardar]');
+      guardar.href = historia;
+      guardar.addEventListener('click', () => {
+        if (navigator.clipboard) navigator.clipboard.writeText(url).catch(() => {});
+        guardar.textContent = '✓ Imagen guardada';
+      });
+      pasos.querySelector('[data-abrir]').href = 'intent://story-camera#Intent;scheme=instagram;package=com.instagram.android;S.browser_fallback_url=https%3A%2F%2Fwww.instagram.com%2F;end';
+      aviso.replaceWith(pasos);
+      btn.setAttribute('aria-expanded', 'false');
+      btn.addEventListener('click', () => {
+        pasos.hidden = !pasos.hidden;
+        btn.setAttribute('aria-expanded', String(!pasos.hidden));
+      });
+      return;
+    }
     const decir = html => { aviso.innerHTML = html; aviso.hidden = false; };
     // La imagen se baja antes de pulsar: el móvil solo deja compartir justo al tocar el botón
     let archivo = null, bajando = null;
