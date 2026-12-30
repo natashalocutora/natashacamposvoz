@@ -22,6 +22,7 @@
     const m = t.match(/^\s*((?:\dx)?\d{1,2}(?:\.\d)?)[\s._—-]+/i);
     if (m) { num = m[1]; t = t.slice(m[0].length); }
     if (/spoiler/i.test(t)) { especial = true; t = t.replace(/spoiler\s*/i, ''); }
+    if (/tomas falsas/i.test(t)) especial = true;
     t = t.replace(/\(Escúchalo[^)]*\)/i, '').replace(/^tr[aá]iler\s+/i, '').replace(/\s+/g, ' ').trim().replace(/\.$/, '');
     if (t === t.toUpperCase()) t = t.toLowerCase();
     num = num.toLowerCase().replace(/^(\dx)(\d)$/, '$10$2');
@@ -41,6 +42,7 @@
   function ordenar(items) {
     const peso = e => {
       if (esAvance(e)) return -1;
+      if (serie === 'lilas') return 0; // se publica en orden: cada cosa (tomas falsas incluidas) por su fecha
       const c = limpiar(e.title);
       if (c.especial) return 1000;
       return c.num ? parseFloat(c.num.replace(/^\dx/i, '')) : 500;

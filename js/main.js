@@ -183,7 +183,7 @@
 
   // Datos de podcasts (RSS): número de episodios en cada mundo
   const P = window.PODCASTS || {};
-  const esTrailer = t => /tr[aá]iler|adelanto|pr[oó]ximamente|comunicado|petici[oó]n|propio podcast|lilas para un duque/i.test(t);
+  const esTrailer = t => /tr[aá]iler|adelanto|pr[oó]ximamente|comunicado|petici[oó]n|propio podcast|tomas falsas|lilas para un duque/i.test(t);
   document.querySelectorAll('[data-podcast]').forEach(card => {
     const p = P[card.dataset.podcast];
     const meta = card.querySelector('[data-meta]');
