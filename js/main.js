@@ -181,6 +181,39 @@
     });
   });
 
+  // Historia de Instagram: comparte una imagen vertical (con un enlace Instagram solo ofrece los mensajes)
+  // y deja el enlace copiado para pegarlo en el sticker «Enlace». Solo en móviles que lo admiten.
+  document.querySelectorAll('[data-historia]').forEach(caja => {
+    const { historia, historiaUrl: url } = caja.dataset;
+    const admite = navigator.canShare && matchMedia('(pointer: coarse)').matches
+      && navigator.canShare({ files: [new File(['x'], 'historia.jpg', { type: 'image/jpeg' })] });
+    if (!admite) return;
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = caja.querySelector('button').className;
+    btn.textContent = '📸 Historia de Instagram';
+    const aviso = document.createElement('p');
+    aviso.className = 'historia__aviso';
+    aviso.setAttribute('role', 'status');
+    aviso.hidden = true;
+    caja.append(btn, aviso);
+    const decir = html => { aviso.innerHTML = html; aviso.hidden = false; };
+    // La imagen se baja antes de pulsar: el móvil solo deja compartir justo al tocar el botón
+    let archivo = null, bajando = null;
+    const bajar = () => bajando = bajando || fetch(historia)
+      .then(r => { if (!r.ok) throw new Error(r.status); return r.blob(); })
+      .then(b => { archivo = new File([b], 'historia.jpg', { type: 'image/jpeg' }); })
+      .catch(() => { bajando = null; });
+    new IntersectionObserver((v, o) => { if (v.some(x => x.isIntersecting)) { o.disconnect(); bajar(); } }, { rootMargin: '300px' }).observe(btn);
+    btn.addEventListener('click', async () => {
+      if (!archivo) { bajar(); decir('Preparando la imagen… Vuelve a pulsar en un momento.'); return; }
+      if (navigator.clipboard) navigator.clipboard.writeText(url).catch(() => {});
+      decir('Elige <strong>Instagram</strong> y luego <strong>Historia</strong>. El enlace ya está copiado: para que se pueda pulsar, añade el sticker <strong>«Enlace»</strong> y pégalo.');
+      try { await navigator.share({ files: [archivo] }); }
+      catch (e) { if (e.name !== 'AbortError') decir('No se ha podido abrir el menú de compartir. Prueba desde Chrome o Safari.'); }
+    });
+  });
+
   // Datos de podcasts (RSS): número de episodios en cada mundo
   const P = window.PODCASTS || {};
   const esTrailer = t => /tr[aá]iler|adelanto|pr[oó]ximamente|comunicado|petici[oó]n|propio podcast|tomas falsas|lilas para un duque/i.test(t);

@@ -188,6 +188,8 @@ p { margin: 0 0 1em; }
 .compartir__btn { font: 600 .88rem var(--sans); color: var(--texto); background: transparent; border: 1px solid rgba(255,255,255,.22); border-radius: 999px; padding: .5em 1.1em; cursor: pointer; transition: border-color .2s, background .2s; }
 .compartir__menu { flex-basis: 100%; display: flex; flex-wrap: wrap; gap: .5rem; }
 .compartir__menu[hidden] { display: none; }
+.historia__aviso { flex-basis: 100%; margin: .2rem 0 0; font-size: .88rem; line-height: 1.5; }
+.historia__aviso[hidden] { display: none; }
 .compartir__menu a { font: 600 .85rem var(--sans); text-decoration: none; border-radius: 999px; padding: .45em 1em; background: var(--lila); color: #1a1020; }
 .compartir--garaje .compartir__btn:hover { border-color: #ff8a2a; background: rgba(255,138,42,.12); }
 .compartir--garaje .compartir__menu a { background: linear-gradient(90deg, #ff6a13, #ffb02e); color: #1a0a00; }

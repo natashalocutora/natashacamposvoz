@@ -154,6 +154,8 @@
 
   const fila = document.createElement('div');
   fila.className = 'f-compartir';
+  const lista = document.getElementById('episodios');
+  if (lista) { fila.dataset.historia = `../img/historias/${lista.dataset.serie}.jpg`; fila.dataset.historiaUrl = url; }
   fila.innerHTML = `
     <button type="button" class="f-compartir__btn" data-compartir>📤 Compartir</button>
     <button type="button" class="f-compartir__btn" data-copiar>🔗 Copiar enlace</button>
