@@ -206,7 +206,7 @@
       const nombre = `historia-${historia.split('/').pop()}`;
       pasos.innerHTML = `<li><a class="${btn.className}" data-guardar download="${nombre}">⬇️ Guardar la imagen</a></li>
         <li><a class="${btn.className}" data-abrir>📸 Abrir Instagram</a></li>
-        <li>Elige la imagen en tu galería: es la más reciente.</li>
+        <li>Pulsa <strong>+</strong>, elige <strong>Historia</strong> y toca la imagen: es la más reciente de tu galería.</li>
         <li>Añade el sticker <strong>«Enlace»</strong> y pega: el enlace ya está copiado.</li>`;
       const guardar = pasos.querySelector('[data-guardar]');
       guardar.href = historia;
