@@ -204,17 +204,23 @@
       pasos.className = 'historia__pasos';
       pasos.hidden = true;
       const nombre = `historia-${historia.split('/').pop()}`;
-      pasos.innerHTML = `<li><a class="${btn.className}" data-guardar download="${nombre}">⬇️ Guardar la imagen</a></li>
-        <li><a class="${btn.className}" data-abrir>📸 Abrir Instagram</a></li>
-        <li>Pulsa <strong>+</strong>, elige <strong>Historia</strong> y toca la imagen: es la más reciente de tu galería.</li>
-        <li>Añade el sticker <strong>«Enlace»</strong> y pega: el enlace ya está copiado.</li>`;
-      const guardar = pasos.querySelector('[data-guardar]');
-      guardar.href = historia;
-      guardar.addEventListener('click', () => {
+      pasos.innerHTML = `<li><a class="${btn.className}" data-ir download="${nombre}">📸 Guardar imagen y abrir Instagram</a></li>
+        <li>En Instagram, pulsa <strong>+</strong>, elige <strong>Historia</strong> y toca la imagen: es la más reciente de tu galería.</li>
+        <li>Ponle música y añade el sticker <strong>«Enlace»</strong>: pega y listo, el enlace ya está copiado.</li>`;
+      const instagram = 'intent://story-camera#Intent;scheme=instagram;package=com.instagram.android;S.browser_fallback_url=https%3A%2F%2Fwww.instagram.com%2F;end';
+      const ir = pasos.querySelector('[data-ir]');
+      ir.href = historia;
+      // Primer toque: guarda la imagen, copia el enlace y abre Instagram. Después queda como «Abrir Instagram»
+      ir.addEventListener('click', () => {
+        if (!ir.hasAttribute('download')) return;
         if (navigator.clipboard) navigator.clipboard.writeText(url).catch(() => {});
-        guardar.textContent = '✓ Imagen guardada';
+        setTimeout(() => {
+          ir.removeAttribute('download');
+          ir.href = instagram;
+          ir.textContent = '✓ Imagen guardada · Abrir Instagram';
+          location.href = instagram;
+        }, 1200);
       });
-      pasos.querySelector('[data-abrir]').href = 'intent://story-camera#Intent;scheme=instagram;package=com.instagram.android;S.browser_fallback_url=https%3A%2F%2Fwww.instagram.com%2F;end';
       aviso.replaceWith(pasos);
       btn.setAttribute('aria-expanded', 'false');
       btn.addEventListener('click', () => {
